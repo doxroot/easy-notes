@@ -1,2 +1,2 @@
-# easy-notes
+# Doxroot Easy Notes
 Android App - easy notes
