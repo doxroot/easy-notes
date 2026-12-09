@@ -11,5 +11,6 @@ The technologies used are Capacitor JS and Vue JS 3. Any vulnerability that aris
 
 For maximum security, it is recommended to run every app in a secure, isolated sandbox environment—such as using separate Android Work Profiles—to keep them completely separated from the rest of your device.
 
-
-![Image dashboard](doxroot_easy_notes_1.png)
+| Dashboard | Dashboard | Edit | Settings |
+| :---: | :---: | :---: | :---: |
+| ![Dashboard](doxroot_easy_notes_1.png) | ![Dashboard](doxroot_easy_notes_2.png) | ![Edit](doxroot_easy_notes_3.png) | ![Settings](doxroot_easy_notes_4.png) |
